@@ -1,0 +1,26 @@
+{
+	"version": 1,
+	"default_lang": "en",
+	"languages": [
+		{ "code": "en", "name": "English", "bundled": true },
+		{ "code": "vi", "name": "Tiếng Việt", "file": "lang_vi.json" },
+		{ "code": "ko", "name": "한국어", "file": "lang_ko.json" },
+		{ "code": "ja", "name": "日本語", "file": "lang_ja.json" },
+		{ "code": "zh", "name": "简体中文", "file": "lang_zh.json" },
+		{ "code": "es", "name": "Español", "file": "lang_es.json" },
+		{ "code": "fr", "name": "Français", "file": "lang_fr.json" },
+		{ "code": "de", "name": "Deutsch", "file": "lang_de.json" },
+		{ "code": "it", "name": "Italiano", "file": "lang_it.json" },
+		{ "code": "pt", "name": "Português (BR)", "file": "lang_pt.json" },
+		{ "code": "ru", "name": "Русский", "file": "lang_ru.json" },
+		{ "code": "ar", "name": "العربية", "file": "lang_ar.json", "rtl": true },
+		{ "code": "th", "name": "ไทย", "file": "lang_th.json" },
+		{ "code": "id", "name": "Bahasa Indonesia", "file": "lang_id.json" },
+		{ "code": "ms", "name": "Bahasa Melayu", "file": "lang_ms.json" },
+		{ "code": "lo", "name": "ລາວ", "file": "lang_lo.json" },
+		{ "code": "hi", "name": "हिन्दी", "file": "lang_hi.json" },
+		{ "code": "tr", "name": "Türkçe", "file": "lang_tr.json" },
+		{ "code": "pl", "name": "Polski", "file": "lang_pl.json" },
+		{ "code": "tl", "name": "Tagalog", "file": "lang_tl.json" }
+	]
+}

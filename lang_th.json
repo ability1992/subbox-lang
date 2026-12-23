@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "พิชิตแคมเปญครบสมบูรณ์! (60/60)",
 		"victory_header": "ผ่านด่าน!",
 		"victory_next": "ด่านถัดไป (Enter)",
-		"victory_replay": "เล่นซ้ำ (R)"
+		"victory_replay": "เล่นซ้ำ (R)",
+		"confirm_ok": "ยืนยัน",
+		"confirm_cancel": "ยกเลิก",
+		"confirm_restart": "เริ่มด่านนี้ใหม่หรือไม่? การเดินปัจจุบันจะหายไป",
+		"confirm_exit_menu": "กลับสู่เมนูหลักหรือไม่? ความคืบหน้าปัจจุบันจะหายไป",
+		"confirm_open_levels": "ออกจากด่านนี้เพื่อเปิดหน้าเลือกด่านหรือไม่?"
 	},
 	"version": 1
 }

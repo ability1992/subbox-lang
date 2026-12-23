@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "TAPOS NA ANG KAMPANYA! (60/60)",
 		"victory_header": "TAPOS NA ANG ANTAS!",
 		"victory_next": "Susunod (Enter)",
-		"victory_replay": "Ulitin (R)"
+		"victory_replay": "Ulitin (R)",
+		"confirm_ok": "Kumpirmahin",
+		"confirm_cancel": "Kanselahin",
+		"confirm_restart": "I-restart ang level na ito? Mawawala ang kasalukuyang galaw.",
+		"confirm_exit_menu": "Bumalik sa main menu? Mawawala ang kasalukuyang progreso.",
+		"confirm_open_levels": "Umalis sa level na ito at buksan ang pagpili ng level?"
 	},
 	"version": 1
 }

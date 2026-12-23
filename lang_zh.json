@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "全战役通关！(60/60)",
 		"victory_header": "关卡完成！",
 		"victory_next": "下一关 (Enter)",
-		"victory_replay": "重玩 (R)"
+		"victory_replay": "重玩 (R)",
+		"confirm_ok": "确认",
+		"confirm_cancel": "取消",
+		"confirm_restart": "重新开始此关卡？当前步数将会丢失。",
+		"confirm_exit_menu": "返回主菜单？当前进度将会丢失。",
+		"confirm_open_levels": "离开当前关卡并打开关卡选择吗？"
 	},
 	"version": 1
 }

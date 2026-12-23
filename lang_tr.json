@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "SEFER TAMAMLANDI! (60/60)",
 		"victory_header": "BÖLÜM TAMAMLANDI!",
 		"victory_next": "Sonraki (Enter)",
-		"victory_replay": "Tekrar Oyna (R)"
+		"victory_replay": "Tekrar Oyna (R)",
+		"confirm_ok": "Onayla",
+		"confirm_cancel": "İptal",
+		"confirm_restart": "Bu bölüm yeniden başlatılsın mı? Mevcut hamleler kaybolacak.",
+		"confirm_exit_menu": "Ana menüye dönülsün mü? Mevcut ilerleme kaybolacak.",
+		"confirm_open_levels": "Bu bölümden çıkıp bölüm seçimi açılsın mı?"
 	},
 	"version": 1
 }

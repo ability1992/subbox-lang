@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "¡CAMPAÑA COMPLETADA! (60/60)",
 		"victory_header": "¡NIVEL SUPERADO!",
 		"victory_next": "Siguiente (Enter)",
-		"victory_replay": "Repetir (R)"
+		"victory_replay": "Repetir (R)",
+		"confirm_ok": "Confirmar",
+		"confirm_cancel": "Cancelar",
+		"confirm_restart": "¿Reiniciar este nivel? Se perderán los movimientos actuales.",
+		"confirm_exit_menu": "¿Volver al menú principal? Se perderá el progreso actual.",
+		"confirm_open_levels": "¿Salir de este nivel y abrir la selección de niveles?"
 	},
 	"version": 1
 }

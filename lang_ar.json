@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "اكتملت الحملة! (60/60)",
 		"victory_header": "اكتملت المرحلة!",
 		"victory_next": "التالي (Enter)",
-		"victory_replay": "إعادة اللعب (R)"
+		"victory_replay": "إعادة اللعب (R)",
+		"confirm_ok": "تأكيد",
+		"confirm_cancel": "إلغاء",
+		"confirm_restart": "إعادة تشغيل هذا المستوى؟ ستُفقد الحركات الحالية.",
+		"confirm_exit_menu": "العودة إلى القائمة الرئيسية؟ سيُفقد التقدم الحالي.",
+		"confirm_open_levels": "مغادرة هذا المستوى وفتح اختيار المستويات؟"
 	},
 	"version": 1
 }

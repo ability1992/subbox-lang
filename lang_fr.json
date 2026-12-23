@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "CAMPAGNE TERMINÉE ! (60/60)",
 		"victory_header": "NIVEAU TERMINÉ !",
 		"victory_next": "Suivant (Enter)",
-		"victory_replay": "Rejouer (R)"
+		"victory_replay": "Rejouer (R)",
+		"confirm_ok": "Confirmer",
+		"confirm_cancel": "Annuler",
+		"confirm_restart": "Recommencer ce niveau ? Les déplacements actuels seront perdus.",
+		"confirm_exit_menu": "Retourner au menu principal ? La progression actuelle sera perdue.",
+		"confirm_open_levels": "Quitter ce niveau et ouvrir la sélection des niveaux ?"
 	},
 	"version": 1
 }

@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "KEMPEN TAMAT! (60/60)",
 		"victory_header": "TAHAP SELESAI!",
 		"victory_next": "Seterusnya (Enter)",
-		"victory_replay": "Main Semula (R)"
+		"victory_replay": "Main Semula (R)",
+		"confirm_ok": "Sahkan",
+		"confirm_cancel": "Batal",
+		"confirm_restart": "Mulakan semula tahap ini? Langkah semasa akan hilang.",
+		"confirm_exit_menu": "Kembali ke menu utama? Kemajuan semasa akan hilang.",
+		"confirm_open_levels": "Tinggalkan tahap ini dan buka pilihan tahap?"
 	},
 	"version": 1
 }

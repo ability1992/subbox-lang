@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "CAMPAGNA COMPLETATA! (60/60)",
 		"victory_header": "LIVELLO COMPLETATO!",
 		"victory_next": "Prossimo (Enter)",
-		"victory_replay": "Rigioca (R)"
+		"victory_replay": "Rigioca (R)",
+		"confirm_ok": "Conferma",
+		"confirm_cancel": "Annulla",
+		"confirm_restart": "Ricominciare questo livello? Le mosse attuali andranno perse.",
+		"confirm_exit_menu": "Tornare al menu principale? I progressi attuali andranno persi.",
+		"confirm_open_levels": "Lasciare questo livello e aprire la selezione livelli?"
 	},
 	"version": 1
 }

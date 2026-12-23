@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "HOÀN THÀNH CHIẾN DỊCH! (60/60)",
 		"victory_header": "HOÀN THÀNH MÀN!",
 		"victory_next": "Màn tiếp (Enter)",
-		"victory_replay": "Chơi lại (R)"
+		"victory_replay": "Chơi lại (R)",
+		"confirm_ok": "Xác nhận",
+		"confirm_cancel": "Hủy",
+		"confirm_restart": "Chơi lại màn này? Các bước đi hiện tại sẽ bị mất.",
+		"confirm_exit_menu": "Thoát ra menu chính? Tiến trình màn hiện tại sẽ bị mất.",
+		"confirm_open_levels": "Rời màn chơi hiện tại để mở danh sách màn?"
 	},
 	"version": 1
 }

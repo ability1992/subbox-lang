@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "KAMPANYE SELESAI! (60/60)",
 		"victory_header": "LEVEL SELESAI!",
 		"victory_next": "Berikutnya (Enter)",
-		"victory_replay": "Main Lagi (R)"
+		"victory_replay": "Main Lagi (R)",
+		"confirm_ok": "Konfirmasi",
+		"confirm_cancel": "Batal",
+		"confirm_restart": "Ulangi level ini? Langkah saat ini akan hilang.",
+		"confirm_exit_menu": "Kembali ke menu utama? Progres saat ini akan hilang.",
+		"confirm_open_levels": "Tinggalkan level ini dan buka pemilihan level?"
 	},
 	"version": 1
 }

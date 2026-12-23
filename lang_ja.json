@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "キャンペーン完全クリア！ (60/60)",
 		"victory_header": "ステージクリア！",
 		"victory_next": "次へ (Enter)",
-		"victory_replay": "もう一度 (R)"
+		"victory_replay": "もう一度 (R)",
+		"confirm_ok": "確認",
+		"confirm_cancel": "キャンセル",
+		"confirm_restart": "このレベルをやり直しますか？現在の手数は失われます。",
+		"confirm_exit_menu": "メインメニューに戻りますか？現在の進行状況は失われます。",
+		"confirm_open_levels": "このレベルを離れてレベル選択を開きますか？"
 	},
 	"version": 1
 }

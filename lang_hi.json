@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "अभियान पूर्ण! (60/60)",
 		"victory_header": "स्तर पूर्ण!",
 		"victory_next": "अगला (Enter)",
-		"victory_replay": "फिर से खेलें (R)"
+		"victory_replay": "फिर से खेलें (R)",
+		"confirm_ok": "पुष्टि करें",
+		"confirm_cancel": "रद्द करें",
+		"confirm_restart": "क्या इस स्तर को पुनः शुरू करें? वर्तमान चालें खो जाएंगी।",
+		"confirm_exit_menu": "मुख्य मेनू पर लौटें? वर्तमान प्रगति खो जाएगी।",
+		"confirm_open_levels": "क्या इस स्तर को छोड़कर स्तर चयन खोलें?"
 	},
 	"version": 1
 }

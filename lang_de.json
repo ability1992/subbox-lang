@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "KAMPAGNE ABGESCHLOSSEN! (60/60)",
 		"victory_header": "LEVEL GESCHAFFT!",
 		"victory_next": "Nächstes (Enter)",
-		"victory_replay": "Nochmal (R)"
+		"victory_replay": "Nochmal (R)",
+		"confirm_ok": "Bestätigen",
+		"confirm_cancel": "Abbrechen",
+		"confirm_restart": "Dieses Level neu starten? Aktuelle Züge gehen verloren.",
+		"confirm_exit_menu": "Zurück zum Hauptmenü? Der aktuelle Fortschritt geht verloren.",
+		"confirm_open_levels": "Dieses Level verlassen und die Levelauswahl öffnen?"
 	},
 	"version": 1
 }

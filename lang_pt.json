@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "CAMPANHA CONCLUÍDA! (60/60)",
 		"victory_header": "FASE CONCLUÍDA!",
 		"victory_next": "Próxima (Enter)",
-		"victory_replay": "Jogar de Novo (R)"
+		"victory_replay": "Jogar de Novo (R)",
+		"confirm_ok": "Confirmar",
+		"confirm_cancel": "Cancelar",
+		"confirm_restart": "Reiniciar este nível? Os movimentos atuais serão perdidos.",
+		"confirm_exit_menu": "Voltar ao menu principal? O progresso atual será perdido.",
+		"confirm_open_levels": "Sair deste nível e abrir a seleção de níveis?"
 	},
 	"version": 1
 }

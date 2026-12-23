@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "ຜ່ານທຸກດ່ານແລ້ວ! (60/60)",
 		"victory_header": "ຜ່ານດ່ານແລ້ວ!",
 		"victory_next": "ດ່ານຕໍ່ໄປ (Enter)",
-		"victory_replay": "ຫຼິ້ນອີກ (R)"
+		"victory_replay": "ຫຼິ້ນອີກ (R)",
+		"confirm_ok": "ຢືນຢັນ",
+		"confirm_cancel": "ຍົກເລີກ",
+		"confirm_restart": "ເລີ່ມດ່ານນີ້ໃໝ່ບໍ່? ການເຄື່ອນໄຫວປັດຈຸບັນຈະຫາຍໄປ.",
+		"confirm_exit_menu": "ກັບໄປເມນູຫຼັກບໍ່? ຄວາມຄືບໜ້າປັດຈຸບັນຈະຫາຍໄປ.",
+		"confirm_open_levels": "ອອກຈາກດ່ານນີ້ເພື່ອເປີດລາຍການດ່ານບໍ່?"
 	},
 	"version": 1
 }

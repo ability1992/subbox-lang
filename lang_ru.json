@@ -168,7 +168,12 @@
 		"victory_campaign_complete": "КАМПАНИЯ ПРОЙДЕНА! (60/60)",
 		"victory_header": "УРОВЕНЬ ПРОЙДЕН!",
 		"victory_next": "Далее (Enter)",
-		"victory_replay": "Заново (R)"
+		"victory_replay": "Заново (R)",
+		"confirm_ok": "Подтвердить",
+		"confirm_cancel": "Отмена",
+		"confirm_restart": "Перезапустить уровень? Текущие ходы будут потеряны.",
+		"confirm_exit_menu": "Вернуться в главное меню? Текущий прогресс будет потерян.",
+		"confirm_open_levels": "Покинуть уровень и открыть выбор уровней?"
 	},
 	"version": 1
 }
